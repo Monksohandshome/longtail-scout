@@ -1,0 +1,86 @@
+{
+  "cash": 9871.448077048417,
+  "starting_cash": 10000.0,
+  "realized_pnl": -28.55192295158271,
+  "positions": [
+    {
+      "token_id": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+      "id": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+      "symbol": "SI",
+      "name": "Super Inu",
+      "entry_price": 0.015556244610926634,
+      "entry_time": "2026-12-11T16:06:58.197009Z",
+      "size_usd": 100.0,
+      "quantity": 6377.116237284035,
+      "score": 53.33,
+      "flags": [],
+      "last_price": 0.016813100514219425,
+      "pool_address": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+      "pool_side": "base",
+      "dex": "raydium"
+    }
+  ],
+  "trades": [
+    {
+      "token_id": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "id": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "symbol": "STONK",
+      "entry_price": 0.05928911400446533,
+      "exit_price": 0.05273929502596252,
+      "exit_time": "2026-12-11T05:51:59.883971Z",
+      "exit_reason": "stop_loss",
+      "pnl_pct": -12.020069486923575,
+      "pnl_usd": -12.020069486923575
+    },
+    {
+      "token_id": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+      "id": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+      "symbol": "USELESS",
+      "entry_price": 0.08042356049009852,
+      "exit_price": 0.0717683005446196,
+      "exit_time": "2026-12-11T16:51:56.823301Z",
+      "exit_reason": "stop_loss",
+      "pnl_pct": -11.738029097823016,
+      "pnl_usd": -11.738029097823016
+    },
+    {
+      "token_id": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+      "id": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+      "symbol": "FARTCOIN",
+      "entry_price": 0.05758457417628931,
+      "exit_price": 0.05539317675362572,
+      "exit_time": "2026-12-12T18:51:56.486951Z",
+      "exit_reason": "max_hold",
+      "pnl_pct": -4.857541939454691,
+      "pnl_usd": -4.857541939454691
+    },
+    {
+      "token_id": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "id": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "symbol": "ZEC",
+      "entry_price": 745.6855057642427,
+      "exit_price": 716.1818877824675,
+      "exit_time": "2026-12-13T00:21:58.326957Z",
+      "exit_reason": "max_hold",
+      "pnl_pct": -5.006938026281347,
+      "pnl_usd": -5.006938026281347
+    },
+    {
+      "token_id": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+      "id": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+      "symbol": "SPCX",
+      "entry_price": 135.936136177366,
+      "exit_price": 144.40828445694018,
+      "exit_time": "2026-12-13T06:36:59.229321Z",
+      "exit_reason": "max_hold",
+      "pnl_pct": 5.0706555988999185,
+      "pnl_usd": 5.0706555988999185
+    }
+  ],
+  "cycle_id": "202612130751",
+  "event_head": "20318fb2276783bf2e4dc2c994ec4325b2b9d488beab2f41cd969f8e2b8f82b8",
+  "strategy_version": "v1.1.0",
+  "config_hash": "e4964912e8db0110cb5a0d457fbc388c156d140be121a85a9b07ea4a88079f8e",
+  "ledger_backend": "sqlite",
+  "ledger_db": "ledger.db"
+}
