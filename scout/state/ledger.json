@@ -1,25 +1,8 @@
 {
-  "cash": 9871.448077048417,
+  "cash": 9968.041471032138,
   "starting_cash": 10000.0,
-  "realized_pnl": -28.55192295158271,
-  "positions": [
-    {
-      "token_id": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
-      "id": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
-      "symbol": "SI",
-      "name": "Super Inu",
-      "entry_price": 0.015556244610926634,
-      "entry_time": "2026-12-11T16:06:58.197009Z",
-      "size_usd": 100.0,
-      "quantity": 6377.116237284035,
-      "score": 53.33,
-      "flags": [],
-      "last_price": 0.016813100514219425,
-      "pool_address": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
-      "pool_side": "base",
-      "dex": "raydium"
-    }
-  ],
+  "realized_pnl": -31.95852896786134,
+  "positions": [],
   "trades": [
     {
       "token_id": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
@@ -75,10 +58,21 @@
       "exit_reason": "max_hold",
       "pnl_pct": 5.0706555988999185,
       "pnl_usd": 5.0706555988999185
+    },
+    {
+      "token_id": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+      "id": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+      "symbol": "SI",
+      "entry_price": 0.015556244610926634,
+      "exit_price": 0.015192454162220164,
+      "exit_time": "2026-12-13T16:07:00.204695Z",
+      "exit_reason": "max_hold",
+      "pnl_pct": -3.40660601627863,
+      "pnl_usd": -3.40660601627863
     }
   ],
-  "cycle_id": "202612130751",
-  "event_head": "20318fb2276783bf2e4dc2c994ec4325b2b9d488beab2f41cd969f8e2b8f82b8",
+  "cycle_id": "202612131852",
+  "event_head": "fde6df503486ea9c9713386e92c1b998135fc9cefcad9ade570ebef86a5bcb2f",
   "strategy_version": "v1.1.0",
   "config_hash": "e4964912e8db0110cb5a0d457fbc388c156d140be121a85a9b07ea4a88079f8e",
   "ledger_backend": "sqlite",

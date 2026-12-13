@@ -526,11 +526,12 @@ class RunPyTest(unittest.TestCase):
             "SELECT eligibility, reasons_json FROM events"
             " WHERE action='SKIP'").fetchall()
         codes = {r[0] for r in skips}
-        # REPRO scores < 70 under Formula v1 (liquidity component is 0),
-        # so run.py skips it on score; its scorer reasons still name the
-        # liquidity block. The score-78 gate rejection itself is covered
-        # by the unit test test_mbud_repro_gate.
-        self.assertIn("below_min_score", codes)
+        # REPRO scores ~64 under Formula v1 (liquidity component is 0):
+        # above strategy v1.1.0's min_score 50, so the blocking
+        # liquidity_unknown flag is the skip reason. The score-78 gate
+        # rejection itself is covered by the unit test
+        # test_mbud_repro_gate.
+        self.assertIn("liquidity_unknown", codes)
         self.assertTrue(any("liquidity_unknown" in (r[1] or "")
                             for r in skips))
         cycle = conn.execute(
@@ -590,8 +591,11 @@ class RunPyTest(unittest.TestCase):
                  "So66666666666666666666666666666666666666666",
                  "So77777777777777777777777777777777777777777",
                  "So88888888888888888888888888888888888888888"]):
+            # liq just above the $50k thin-liquidity gate keeps the
+            # liquidity factor near 0, so these score well under
+            # strategy v1.1.0's min_score 50 and all five skip.
             cands.append(_cand(mint, f"LOW{i}", 1.0, r24=-40.0, r7=-40.0,
-                               vol=10_000.0, now=self.now))
+                               vol=10_000.0, liq=60_000.0, now=self.now))
         env_path = self._write_envelope("env5.json", cands)
         res = self._run(env_path, "202612110130")
         self.assertEqual(res.returncode, 0, res.stdout + res.stderr)

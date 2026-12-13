@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "cycle_id": "202612131852",
+  "cash": 9968.041471032138,
+  "positions": [],
+  "trades": [
+    {
+      "position_id": "pos-202612101922-6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "symbol": "STONK",
+      "exit_reason": "stop_loss",
+      "entry_price": 0.05928911400446533,
+      "exit_price": 0.05273929502596252,
+      "quantity": 1673.2241957947122,
+      "proceeds": 87.97993051307643,
+      "net_pnl": -12.020069486923575,
+      "closed_at": "2026-12-11T05:51:59.883971Z"
+    },
+    {
+      "position_id": "pos-202612101936-Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+      "mint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+      "symbol": "USELESS",
+      "exit_reason": "stop_loss",
+      "entry_price": 0.08042356049009852,
+      "exit_price": 0.0717683005446196,
+      "quantity": 1233.5188779874543,
+      "proceeds": 88.26197090217698,
+      "net_pnl": -11.738029097823016,
+      "closed_at": "2026-12-11T16:51:56.823301Z"
+    },
+    {
+      "position_id": "pos-202612101842-9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+      "mint": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+      "symbol": "FARTCOIN",
+      "exit_reason": "max_hold",
+      "entry_price": 0.05758457417628931,
+      "exit_price": 0.05539317675362572,
+      "quantity": 1722.7526906042515,
+      "proceeds": 95.14245806054531,
+      "net_pnl": -4.857541939454691,
+      "closed_at": "2026-12-12T18:51:56.486951Z"
+    },
+    {
+      "position_id": "pos-202612110007-A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "symbol": "ZEC",
+      "exit_reason": "max_hold",
+      "entry_price": 745.6855057642427,
+      "exit_price": 716.1818877824675,
+      "quantity": 0.1330372916365455,
+      "proceeds": 94.99306197371865,
+      "net_pnl": -5.006938026281347,
+      "closed_at": "2026-12-13T00:21:58.326957Z"
+    },
+    {
+      "position_id": "pos-202612110621-SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+      "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+      "symbol": "SPCX",
+      "exit_reason": "max_hold",
+      "entry_price": 135.936136177366,
+      "exit_price": 144.40828445694018,
+      "quantity": 0.7297837270441738,
+      "proceeds": 105.07065559889992,
+      "net_pnl": 5.0706555988999185,
+      "closed_at": "2026-12-13T06:36:59.229321Z"
+    },
+    {
+      "position_id": "pos-202612111606-DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+      "mint": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+      "symbol": "SI",
+      "exit_reason": "max_hold",
+      "entry_price": 0.015556244610926634,
+      "exit_price": 0.015192454162220164,
+      "quantity": 6377.116237284035,
+      "proceeds": 96.59339398372137,
+      "net_pnl": -3.40660601627863,
+      "closed_at": "2026-12-13T16:07:00.204695Z"
+    }
+  ],
+  "realized_pnl": -31.95852896786134,
+  "unrealized_pnl": 0.0,
+  "win_rate": 0.16666666666666666,
+  "event_head": "fde6df503486ea9c9713386e92c1b998135fc9cefcad9ade570ebef86a5bcb2f"
+}

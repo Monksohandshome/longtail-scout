@@ -3,3 +3,6 @@ __pycache__/
 .env
 scout/state/cache/
 scout/state/*.db
+scout/state/decisions.jsonl
+scout/state/archive-v1.0.0/
+scout/state/archive-fixture/
